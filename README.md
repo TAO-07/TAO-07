@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm ZTAO 👋
 
-<!--
-**TAO-07/TAO-07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Architect turned Vibe Coder — building fast, privacy-first, browser-local creative tools.
 
-Here are some ideas to get you started:
+### 🛠 Projects
+- **[PhotoToSticker.ai](https://phototosticker.ai/)** — Turn photos and GIFs into die-cut stickers 100% locally in your browser (zero uploads, white/holographic borders, 1:1 mm print sheets, and [Discord 320×320 stickers](https://phototosticker.ai/discord-sticker-maker)).
+  - Guide: [How to Make Stickers from Photos](https://phototosticker.ai/how-to-make-stickers)
+  - Tool: [Browser-Local GIF Background Remover](https://phototosticker.ai/gif-background-remover)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ✍️ Writing & Demos
+- **Dev Notes (Hashnode)**: [tao07.hashnode.dev](https://tao07.hashnode.dev/)
+- **Articles (dev.to)**: [dev.to/tao07](https://dev.to/tao07)
+- **Videos (YouTube)**: [@TAO-uv2uc](https://www.youtube.com/@TAO-uv2uc)
